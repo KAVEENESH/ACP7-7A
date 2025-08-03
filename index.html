@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    *{
+        font-family:Courier ;
+        color: whitesmoke;
+        background-color: black;
+    }
+    button:hover{
+        transform: scale(1.1);
+    }
+   </style>
+    <title>student info</title>
+</head>
+<body>
+    <h1>Student info</h1>
+    <button style="background-color: red;" id="1">Kaveenesh</button><br><br>
+    <button style="background-color: red;"id="2">karthiga</button><br><br>
+    <button style="background-color: red;"id="3">vijayasarthy</button>
+    <p id="1a"></p>
+    <p id="1b"></p>
+    <p id="1c"></p>
+    <p id="1d"></p>
+    <p id="2a"></p>
+    <p id="2b"></p>
+    <p id="2c"></p>
+    <p id="2d"></p>
+    <p id="3a"></p>
+    <p id="3b"></p>
+    <p id="3c"></p>
+    <p id="3d"></p>
+    <p id="demoa"></p>
+    <p id="demob"></p>
+    <p id="democ"></p>
+    <script>
+        document.getElementById("1").onclick= function(){
+            var info=["kaveenesh","karthiga","vijayasarthy"]
+            document.getElementById("1a").innerHTML=info[0]
+            var join =["23","24", "24", "24", "23.5"]
+            document.getElementById("1b").innerHTML=join.join ("mark,")
+            document.getElementById("1c").innerHTML = join;join.pop();
+            document.getElementById("1d").innerHTML = join ;
+            function add(a,b,c,d,e){
+                return a+b
+                +c+d+e;
+            }
+            function average(a,b,c,d,e){
+                return add (a,b,c,d,e)/2;
+            }
+            let result = average
+            (23,24,24,24,23)
+            document.getElementById("demoa").innerHTML= "kavin average:" + result;
+        }
+        document.getElementById("2").onclick = function () {
+                var info = ["kaveenesh", "karthiga", "vijayasarthy"]
+                document.getElementById("2a").innerHTML = info[1]
+                var join = ["23", "24", "24", "24", "23.5"]
+                document.getElementById("2b").innerHTML = join.join("mark,")
+                document.getElementById("2c").innerHTML = join; join.pop();
+                document.getElementById("2d").innerHTML = join;
+                 function add(a, b, c, d, e) {
+                return a + b
+                    + c + d + e;
+            }
+            function average(a, b, c, d, e) {
+                return add(a, b, c, d, e) / 2;
+            }
+            let result = average
+                (23, 24, 24, 24, 23)
+            document.getElementById("demob").innerHTML ="karthi average:"+ result;
+            }
+            document.getElementById("3").onclick = function () {
+                    var info = ["kaveenesh", "karthiga", "vijayasarthy"]
+                    document.getElementById("3a").innerHTML = info[2]
+                    var join = ["23", "24", "24", "24", "23.5"]
+                    document.getElementById("3b").innerHTML = join.join("mark,")
+                    document.getElementById("3c").innerHTML = join; join.pop();
+                    document.getElementById("3d").innerHTML = join;
+                     function add(a, b, c, d, e) {
+                    return a + b
+                        + c + d + e;
+                }
+                function average(a, b, c, d, e) {
+                    return add(a, b, c, d, e) / 2;
+                }
+                let result = average
+                    (23, 24, 24, 24, 23)
+                document.getElementById("democ").innerHTML = "vijay average:" + result;
+                }
+    </script>
+</body>
+</html>
